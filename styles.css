@@ -1,0 +1,303 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    overflow-x: hidden;
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: center;
+    background-color: #12242a;
+    padding: 15px 0;
+    gap: 20px;
+}
+
+.nav-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-link:hover {
+    background-color: #2c6a7a;
+}
+
+.nav-link.active {
+    background-color: #423e39;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #1a434e;
+    position: relative;
+}
+
+.main-banner {
+    position: relative;
+    height: calc(100vh - 62px);
+    background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), 
+                url('https://www.raptravelperu.com/wp-content/uploads/portada-ventaja-turismo-peru-1.webp') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+    animation: fadeInBanner 3s ease-out forwards;
+}
+
+.banner-content {
+    padding: 20px;
+}
+
+.banner-title {
+    font-size: 4rem;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    animation: slideFromLeft 3s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+.banner-subtitle {
+    font-size: 1.8rem;
+    margin-bottom: 35px;
+    font-weight: 300;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+}
+
+.banner-btn {
+    padding: 15px 35px;
+    font-size: 1.2rem;
+    background-color: #3b3b3b;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(230, 126, 34, 0.4);
+    animation: bounceButton 3s ease-in-out forwards; 
+}
+
+
+@keyframes fadeInBanner {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideFromLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-200px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes bounceButton {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-25px); }
+    60% { transform: translateY(-12px); }
+}
+
+.card-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.card {
+    background-color: #ffffff;
+    flex: 1;
+    min-width: 280px;
+    max-width: 350px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.5s ease, box-shadow 0.5s ease, background-color 0.5s ease;
+}
+
+.card-image-wrapper {
+    height: 220px;
+    overflow: hidden;
+}
+
+.card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 25px;
+    text-align: center;
+}
+
+.card-info h3 {
+    margin-bottom: 10px;
+    color: #2c3e50;
+    font-size: 1.4rem;
+}
+
+.card-info p {
+    color: #7f8c8d;
+}
+
+
+
+
+.card:hover {
+    transform: scale(1.10); 
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+    background-color: #eef7f9; 
+}
+
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    padding: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    background: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+    height: 260px;
+    transition: transform 0.6s ease-in-out, box-shadow 0.4s ease;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.badge {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(0,0,0,0.75);
+    color: #fff;
+    padding: 5px 12px;
+    font-size: 0.8rem;
+    border-radius: 4px;
+}
+
+
+.item-1 { 
+    transform: rotate(15deg);
+}
+
+.item-2 { 
+    transform: scale(1.2); 
+}
+
+.item-3 { 
+    transform: translateX(50px); 
+}
+.item-4 { 
+    transform: skewX(10deg);
+}
+.item-1:hover {
+    transform: rotate(-10deg) scale(1.1);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.item-2:hover {
+    transform: scale(1) rotate(8deg);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.item-3:hover {
+    transform: translateY(-25px) translateX(25px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.18);
+}
+
+.item-4:hover {
+    transform: skewX(-15deg) scale(1.05);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+
+html, body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.main-footer {
+    background-color: #112d35;
+    color: #b0bec5;
+    padding: 20px 0;
+    font-size: 0.9rem;
+    border-top: 3px solid #e67e22;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-brand {
+    font-weight: 400;
+}
+
+.footer-links {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-links a {
+    color: #b0bec5;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #ffffff; 
+}
+
+
+@media (max-width: 600px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
